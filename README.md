@@ -203,3 +203,7 @@ request.
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Working with Claude
+
+This repo follows five Claude Code habits: Opus plans and Sonnet builds, explanations come as HTML animations, verifiers come first, and every pull request gets a second-agent review. The rules are in [CLAUDE.md](CLAUDE.md) and explained in [docs/claude-habits.md](docs/claude-habits.md). Run `./verify.sh` before calling any change done.
